@@ -12,10 +12,23 @@
 ---
 
 ### 📑 Sobre Mim
+Diretor de Operações e TI (COO/CTO) | S&OP | Engenheiro de Produção & Especialista Lean Seis Sigma | Gestão de Dados | Business Development Manager
+Engenheiro de Produção com MBA Executivo, atuo como o elo estratégico entre a eficiência operacional e a inovação tecnológica. Minha missão é transformar processos complexos em operações escaláveis, rentáveis e baseadas em dados.
 
-Sou um **Arquiteto de Operações** com visão de dono. Atuo na liderança estratégica do ecossistema **CGC Atacadista, DVC, MT Descartáveis e Emporium Embalagens**. Minha missão é unir a precisão da Engenharia de Produção com a inovação tecnológica para gerar escalabilidade real.
+Minha trajetória é marcada pela entrega de resultados tangíveis através da Engenharia de Dados e da Governança Sistêmica. Fui o responsável direto por projetos de Fusão e Unificação de Marcas, além da implantação e gestão de ecossistemas ERP. Tambem desenvolvi e executei treinamentos e ajudei alguns colaboradores em sua trejetoria profissional. Essas iniciativas não foram apenas técnicas, mas estratégicas: resultaram em um aumento de receitas, estabilidade sistêmica e uma redução da margem de erro operacional.
 
-- 🛠️ **Foco Atual:** Reestruturação sistêmica de alta complexidade.
+O que entrego como líder e estrategista:
+
+Cultura Data-Driven: Implementação de Governança de Dados para visibilidade de mercado e suporte à decisão executiva.
+
+Eficiência Lean: Especialista Lean Seis Sigma (Yellow Belt) com foco em melhoria contínua, redução de desperdícios e otimização da cadeia logística.
+
+Escalabilidade e Inovação: Reestruturação operacional completa para preparar o negócio para o crescimento acelerado, aliando tecnologia de ponta ao melhor custo-benefício.
+
+Liderança de Alta Performance: Gestão focada no potencial individual para gerar resultados coletivos. Acredito em uma liderança justa, prática e eficiente, onde a organização e o controle são os pilares para a excelência.
+
+Meu foco é garantir que o cliente perceba valor real em cada interação, entregando qualidade, preço competitivo e cumprimento rigoroso de prazos. Transformo a visão de engenharia em vantagem competitiva de mercado.
+
 - 📊 **Data Driven:** Especialista em extração SQL e dashboards em Power BI para decisões executivas.
 - ⚙️ **Processos:** Modelagem BPMN 2.0 e melhoria contínua via ciclo DMAIC.
 - 💡 **Propósito:** Entregar eficiência operacional máxima com o melhor benefício.
